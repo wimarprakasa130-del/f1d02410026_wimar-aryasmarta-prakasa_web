@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas Teater - Tentang Kami</title>
+    <link rel="stylesheet" href="atom.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <p>LOGO</p>
+        </div>
+        <nav class="header-tengah">
+            <a href="index.html">Beranda</a>
+            <a href="page2.html">Tentang</a>
+            <a href="index.html#pertunjukan">Pertunjukan</a>
+            <a href="#blog">Blog</a>
+        </nav>
+        <div>
+            <button class="header-kanan-button">MASUK</button>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="padding-bottom: 40px;">
+            <h1>Tentang Komunitas Kami</h1>
+            <p style="max-width: 700px;">
+                Kami adalah sekelompok individu yang percaya bahwa seni pertunjukan dapat menjadi medium yang kuat untuk menyentuh hati, menyampaikan cerita, dan membangun koneksi antarmanusia. Berdiri sejak 2010, kami telah memproduksi puluhan pertunjukan yang melibatkan ratusan anggota komunitas.
+            </p>
+        </section>
+
+        <section class="pilar-section">
+            <h2>Visi & Misi</h2>
+            <div style="display: flex; gap: 40px; text-align: left; margin-top: 40px;">
+                <div style="flex: 1;">
+                    <h3>Visi Kami</h3>
+                    <p>Menjadi ruang kreatif yang inklusif bagi para pencinta seni pertunjukan untuk belajar, berkarya, dan berkembang bersama, serta menginspirasi masyarakat luas melalui karya-karya yang autentik dan bermakna.</p>
+                </div>
+                <div style="flex: 1;">
+                    <h3>Misi Kami</h3>
+                    <ul>
+                        <li>Menyelenggarakan workshop dan pelatihan teater secara rutin.</li>
+                        <li>Memproduksi pertunjukan berkualitas dari berbagai genre.</li>
+                        <li>Membangun jaringan dengan komunitas seni lain.</li>
+                        <li>Memberikan ruang berekspresi bagi semua anggota.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section style="padding: 40px 0; text-align: center;">
+            <h2>Tim Inti Kami</h2>
+            <div style="display: flex; gap: 30px; justify-content: center; flex-wrap: wrap; margin-top: 30px;">
+                <div style="flex: 1 1 200px; border: 1px solid #ddd; padding: 20px; border-radius: 8px;">
+                    <img src="teater.jpeg" alt="Foto Pembina" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h4>Wimar A.P.</h4>
+                    <p>Pembina & Pendiri</p>
+                </div>
+                <div style="flex: 1 1 200px; border: 1px solid #ddd; padding: 20px; border-radius: 8px;">
+                    <img src="teater.jpeg" alt="Foto Sutradara" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h4>Sarah Dewi</h4>
+                    <p>Sutradara Utama</p>
+                </div>
+                <div style="flex: 1 1 200px; border: 1px solid #ddd; padding: 20px; border-radius: 8px;">
+                    <img src="teater.jpeg" alt="Foto Manajer" style="width: 150px; height: 150px; border-radius: 50%; object-fit: cover; margin-bottom: 15px;">
+                    <h4>Budi Santoso</h4>
+                    <p>Manajer Program</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="form-daftar" style="max-width: 600px; margin: 40px auto;">
+            <h2 style="text-align: center;">Kirim Pesan untuk Kami</h2>
+            <form>
+                <label for="nama-pesan">Nama Lengkap <span style="color: red;">*</span></label>
+                <input type="text" id="nama-pesan" name="nama-pesan" required>
+
+                <label for="email-pesan">Email <span style="color: red;">*</span></label>
+                <input type="email" id="email-pesan" name="email-pesan" required>
+
+                <label for="pesan">Pesan <span style="color: red;">*</span></label>
+                <textarea id="pesan" name="pesan" rows="5" style="width: 100%; padding: 10px; border: 1px solid #ced4da; border-radius: 4px;" required></textarea>
+
+                <input type="submit" value="Kirim Pesan">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Website Komunitas Teater <br>
+            Nama : Wimar Aryasmarta Prakasa <br>
+            NIM : F1D02410026
+        </p>
+    </footer>
+</body>
+</html>
+
+
+<!-- // ======================= TOMBOL PELAJARI - ARAH KE TENTANG =======================
+const btnPelajari = document.querySelector(".btn-pelajari");
+if (btnPelajari) {
+    btnPelajari.addEventListener("click", function() {
+        // Ambil nama dari localStorage untuk personalisasi
+        const namaStudent = localStorage.getItem("studentName");
+        
+        // Tampilkan modal konfirmasi sebelum pindah halaman
+        const konfirmasi = confirm(
+            `${namaStudent ? `Halo ${namaStudent}! ` : ''}Anda akan diarahkan ke halaman Tentang untuk mempelajari lebih lanjut tentang komunitas teater kami.\n\n` +
+            `Di halaman tersebut Anda akan menemukan:\n` +
+            `• Visi dan Misi Komunitas\n` +
+            `• Profil Tim Inti Kami\n` +
+            `• Formulir kontak untuk mengirim pesan\n\n` +
+            `Lanjutkan?`
+        );
+        
+        if (konfirmasi) {
+            // Arahkan ke halaman tentang (page2.html)
+            window.location.href = "page2.html";
+        }
+    });
+} -->

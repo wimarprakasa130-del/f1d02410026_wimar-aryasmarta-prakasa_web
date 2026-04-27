@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas Teater - Student Card</title>
+    <link rel="stylesheet" href="atom.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <p>LOGO</p>
+        </div>
+        <nav class="header-tengah">
+            <a href="index.html">Beranda</a>
+            <a href="page2.html">Tentang</a>
+            <a href="#pertunjukan">Pertunjukan</a>
+            <a href="#blog">Blog</a>
+        </nav>
+        <div>
+            <button class="header-kanan-button">MASUK</button>
+        </div>
+    </header> 
+    
+    <main class="container">
+        <section class="hero">
+            <h1>Seni hidup di panggung <br> komunitas kami</h1>
+            <p>
+                Bergabunglah dengan kami dalam perjalanan seni pertunjukan yang mengubah kehidupan.
+                Kami menghadirkan cerita, passion, dan kebersamaan di setiap pertunjukan.
+            </p>
+            <div class="hero-button">
+                <a href="#tiga-pilar"><button class="btn-jelajah">Jelajahi</button></a>
+                <button class="btn-pelajari">Pelajari</button>
+            </div>
+            <div class="hero-image">
+                <img src="teater.jpeg" alt="Pertunjukan teater komunitas">
+            </div>
+        </section>
+
+        <section class="pilar-section" id="tiga-pilar">
+            <p>Apa yang kami tawarkan</p>
+            <h2>Tiga pilar teater komunitas yang <br> membuat kami istimewa</h2>
+            <p>Kami membangun warisan seni yang kuat melalui dedikasi, kreativitas, dan kolaborasi sejati.</p>
+
+            <div class="pilar-container">
+                <div class="pilar-card">
+                    <img src="sejarah-teater.jpeg" alt="Ikon sejarah teater">
+                    <h3>Sejarah dan warisan teater</h3>
+                    <p>Perjalanan kami dimulai dari passion sederhana untuk menceritakan kisah yang menyentuh hati.</p>
+                </div>
+                <div class="pilar-card">
+                    <img src="jenis-teater.jpeg" alt="Ikon jenis pertunjukan">
+                    <h3>Beragam jenis pertunjukan</h3>
+                    <p>Dari drama klasik hingga karya kontemporer, kami menghadirkan berbagai genre.</p>
+                </div>
+                <div class="pilar-card">
+                    <img src="comunitas-teater.jpeg" alt="Ikon komunitas">
+                    <h3>Komunitas yang hidup</h3>
+                    <p>Anggota kami adalah jantung dari semua yang kami lakukan di panggung.</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="pendaftaran-wrapper" id="pertunjukan">
+            <section class="jadwal">
+                <h2>Jadwal Pertunjukan</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Pertunjukan</th>
+                            <th>Tanggal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Drama Klasik</td>
+                            <td>12 Mei 2026</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Musikal Modern</td>
+                            <td>20 Mei 2026</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Festival Teater</td>
+                            <td>30 Mei 2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="form-daftar">
+                <h2>Pendaftaran Anggota</h2>
+                <form id="formAnggota" method="POST" action="proses.php">
+                    <label for="nama">Nama Lengkap <span style="color: red;">*</span></label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+
+                    <label for="email">Email <span style="color: red;">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+
+                    <label for="tanggal-lahir">Tanggal Lahir <span style="color: red;">*</span></label>
+                    <input type="date" id="tanggal-lahir" name="tanggal-lahir" required>
+
+                    <label>Jenis Kelamin <span style="color: red;">*</span></label>
+                    <div>
+                        <input type="radio" id="laki" name="jk" value="laki" required>
+                        <label for="laki" style="display: inline; font-weight: normal;">Laki-laki</label>
+                        
+                        <input type="radio" id="perempuan" name="jk" value="perempuan" required>
+                        <label for="perempuan" style="display: inline; font-weight: normal;">Perempuan</label>
+                    </div>
+
+                    <label for="minat">Minat</label>
+                    <select id="minat" name="minat">
+                        <option value="">Pilih minat</option>
+                        <option value="akting">Akting</option>
+                        <option value="sutradara">Sutradara</option>
+                        <option value="tata-panggung">Tata Panggung</option>
+                    </select>
+
+                    <input type="submit" value="Daftar Sekarang">
+                </form>
+            </section>
+        </div>
+
+        <!-- STUDENT CARD INTERAKTIF -->
+        <div class="student-card-container" id="studentCardArea">
+            <div class="student-card">
+                <h3>🎭 Student Card 🎓</h3>
+                <div class="card-label">Nama Mahasiswa</div>
+                <div class="card-name" id="outputNama">-</div>
+                <div class="student-input-area">
+                    <input type="text" id="inputNama" placeholder="Masukkan nama lengkapmu" autocomplete="off">
+                    <div class="student-buttons">
+                        <button id="btnSimpan" class="btn-simpan">💾 Simpan</button>
+                        <button id="btnTema" class="btn-tema">🌓 Ubah Tema</button>
+                    </div>
+                </div>
+                <div id="pesan" class="pesan-student">✨ Selamat datang! Masukkan nama untuk memulai.</div>
+            </div>
+        </div>
+    </main>
+
+    <hr style="margin: 30px 0;">
+    
+    <footer>
+        <p>
+            Website Komunitas Teater <br>
+            Nama : Wimar Aryasmarta Prakasa <br>
+            NIM : F1D02410026
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
